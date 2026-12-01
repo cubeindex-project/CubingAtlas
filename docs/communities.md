@@ -22,6 +22,7 @@
 - [Cubing Race](https://discord.gg/yEVyXyuZxN) - Participate in official and custom cubing events
 - [2x2 Solvers](https://discord.gg/BT7WQHRKZP) - Join us here in the 2x2 solvers to talk about 2x2 and it's various methods, aswell as a weekly competition!
 - [acubemy](https://discord.gg/GFtuK7PQbB) - the official Discord server of acubemy
+- [CuberPlus](https://discord.gg/ft7tmsSWs)
 - [Cubanormal](https://discord.gg/bRnq8paFDk)
 - [FMC Solvers](https://discord.gg/cpF5ReAMJQ)
 - [Straughan's Development Server](https://discord.gg/GJB2ER2Q3M)
