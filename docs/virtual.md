@@ -14,6 +14,7 @@
 - [Magic Cube Puzzle Web App](https://cube-puzzle.com/) - A magic cube puzzle simulator web app for touch devices and desktop computers.
 - [hi-games.net](https://hi-games.net/cube/) - Virtual 3x3x3 cube simulator with highscores and animated replays!
 - [QWERTYcube](https://selliott512.github.io/qwertycube/) - A fast keyboard and mouse puzzle cube simulator for scrambling, solving, and focused practice in your browser. / [GitHub](https://github.com/selliott512/qwertycube)
+- [Twistylab](https://twistylab.app/) - Play and solve twisty puzzles in the browser, including ones you design yourself, and plan 3x3 and Pyraminx mosaics / [Docs](https://twistylab.app/docs)
 
 ## Desktop
 
