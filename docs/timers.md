@@ -37,6 +37,7 @@
 - [SpeedCubeTimer](https://speedcubetimer.vercel.app/)
 - [Cube Club Timer](https://cubeclub.online/) / [iOS](https://apps.apple.com/gb/app/cube-club-timer/id6757330850)
 - [SubX](https://subx.guru/) - Hit your next sub-X. Track every solve.
+- [ZKT Timer](https://zktimer.app) - Speedcubing timer with an algorithm trainer, smart cube support, live rooms and WCA competition schedules and results / [Android](https://play.google.com/store/apps/details?id=com.zktimer.app) / [iOS](https://apps.apple.com/app/zkt-timer/id6760920873) / [GitHub](https://github.com/ibrhyyme/Zkt-Timer)
 
 ## Desktop timers
 
